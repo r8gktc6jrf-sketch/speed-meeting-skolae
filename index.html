@@ -190,11 +190,11 @@ body {
 .vert { background: rgba(155,222,189,.18); color: #9BDEBD; border: 1px solid #9BDEBD; }
 
 .villes-section {
-  background: #272727;
+  background: transparent;
   padding: 54px 24px 56px;
   text-align: center;
-  border-top: 1px solid rgba(255,255,255,.08);
-  border-bottom: 1px solid rgba(255,255,255,.08);
+  border: none;
+  backdrop-filter: blur(4px);
 }
 
 .villes-label {
@@ -216,7 +216,7 @@ body {
 }
 
 .ville-pill {
-  background: #393939;
+  background: rgba(57,57,57,.86);
   color: #fff;
   border: 1px solid rgba(255,255,255,.14);
   border-radius: 999px;
@@ -239,9 +239,11 @@ body {
 }
 
 .cta-section {
-  background: #1e1e1e;
+  background: transparent;
   padding: 64px 24px 78px;
   text-align: center;
+  position: relative;
+  z-index: 2;
 }
 
 .cta-title {
@@ -385,7 +387,7 @@ body {
     </section>
 
     <section class="cta-section">
-      <div class="cta-title">Déposez votre offre ✦</div>
+      <div class="cta-title">Participez au Speed Meeting National ✦</div>
       <div class="cta-desc">
         Complétez le formulaire officiel SKOLAE et ajoutez votre fiche de poste.<br>
         Les réponses seront centralisées automatiquement dans Microsoft Forms.
@@ -394,7 +396,7 @@ body {
       <a href="https://forms.office.com/Pages/ResponsePage.aspx?id=9dRxw0-zBkueZlF_7ZBCIDWD_k46-yBKuOSkvsn3_HpUQUw2TDRQTFU3RjBGQU5aSFRSSlNXSFRHRS4u"
          target="_blank"
          class="btn-submit">
-         Je dépose mon offre →
+         Je m'inscris →
       </a>
 
       <div class="cta-note">
